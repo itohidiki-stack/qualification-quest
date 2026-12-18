@@ -1,0 +1,9 @@
+# 本番環境の情報は公開リポジトリに入れない
+config/
+.env
+*.ini
+.htaccess
+uploads/
+*.sql
+*.mp3
+ads.txt
